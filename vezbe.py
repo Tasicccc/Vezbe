@@ -1237,4 +1237,4 @@ def paskal(red,kolona):
     if kolona == 1 or kolona == red:
         return 1
     return paskal(red-1,kolona-1 )+ paskal(red-1,kolona)
-print(paskal(15,21))
+print(paskal(15,21))#testovanje za github i push
