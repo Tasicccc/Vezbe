@@ -1237,4 +1237,4 @@ def paskal(red,kolona):
     if kolona == 1 or kolona == red:
         return 1
     return paskal(red-1,kolona-1 )+ paskal(red-1,kolona)
-print(paskal(15,21))#testovanje za github i push #testiranje opet novog komita i gresaka sto se tice gita
+print(paskal(15,21))#testovanje za github i push #testiranje opet novog komita i gresaka sto se tice gita#poslednje testiranje
